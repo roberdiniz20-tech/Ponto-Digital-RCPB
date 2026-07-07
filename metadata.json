@@ -1,0 +1,6 @@
+{
+  "name": "Ponto Digital",
+  "description": "Aplicativo de ponto digital moderno com controle de jornada, histórico, comprovantes e painel de RH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
